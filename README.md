@@ -36,7 +36,11 @@ npm run dev
 ## Penggunaan
 
 1. Buka aplikasi di browser (biasanya di http://localhost:5173/)
-2. Login dengan kredensial yang tersedia
+2. Login dengan memasukkan:
+   - **Email**: Masukkan alamat email bebas (format email valid)
+   - **Password**: Masukkan password bebas
+   
+   Sistem akan menerima kombinasi email dan password apapun selama format email valid.
 3. Jelajahi fitur-fitur aplikasi melalui sidebar navigasi
 
 ## Struktur Proyek
